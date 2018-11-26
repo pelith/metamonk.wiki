@@ -15,7 +15,7 @@ MetaMask exposes the wallet address of the selected account at `web3.currentProv
 1. The user turns on the proxy mode option by toggling it in a dropdown menu
 2. The user adds a proxy contract `(nickname, proxy address, function hash)` and switch to this identity in the side menu
 3. MetaMask changes the exposed address to the address **of the selected identity** (contract address)
-4. If the Dapp wants to initialize a transaction, modify its destination to the proxy contract and encode parameters
+4. If the Dapp wants to initialize a transaction, modify its destination to the address of the proxy contract, and encode parameters according to the type of that proxy contract, supplied by the user
 5. A popup is displayed as normal. The only differences are transformed `amount` and `data`
 6. The user clicks "sign", signing the transaction with the original account
 7. The transaction is sent as before
