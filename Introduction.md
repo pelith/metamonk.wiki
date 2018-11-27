@@ -20,10 +20,12 @@ MetaMask exposes the wallet address of the selected account at `web3.currentProv
 6. The user clicks "sign", signing the transaction with the original account
 7. The transaction is sent as before
 
-If the user turns off the proxy mode option, or it selects the non-contract address, no data is transformed, and the workflow should be identical as if the feature has not exist. The technical notes made whiling development ~can be found here~ (sorry, still organizing).
+If (1) the user turns off the proxy mode option, or (2) it selects the non-contract address, no data is transformed, and the workflow should be identical as if this feature has not exist. This switch ensures its backward-compatibility.
+
+The technical notes made while developing ~can be found here~ (sorry, still organizing).
 
 # Demo
 
-The MetaMask-fork provides testing builds (Chrome only) as zip packages. It is strongly encouraged to use a clean environment to minimize the interferences.
+The MetaMask-fork provides testing builds (Chrome and Firefox only) as zip packages. It is strongly encouraged to use a clean environment to minimize the interferences.
 
-* 4.16: (WIP)
+* 4.14.0: https://github.com/andy0130tw/metamask-extension/releases/tag/v4.14.0-metamonk
