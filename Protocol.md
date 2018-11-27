@@ -3,7 +3,7 @@
 Currently Metamonk supports two types of interfaces of proxy contracts, each of which contains a specific function signature and follows a convention:
 
 1. Traditional: `execute(address, uint256, bytes)`
-2. Gnosis-compatible: `executeTransaction(address, uint256, bytes)`
+2. Gnosis-compatible: `submitTransaction(address, uint256, bytes)`
 
 You can see this list in Metamonk when switching identities:
 
