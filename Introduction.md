@@ -22,7 +22,7 @@ MetaMask exposes the wallet address of the selected account at `web3.currentProv
 
 If (1) the user turns off the proxy mode option, or (2) it selects the non-contract address, no data is transformed, and the workflow should be identical as if this feature has not exist. This switch ensures its backward-compatibility.
 
-The technical notes made while developing ~can be found here~ (sorry, still organizing).
+The technical notes made while developing [can be found here](https://www.notion.so/qbane/MetaMask-Metamonk-dev-74cb6725e8344b0da581e236c3dbcab1) (on Notion).
 
 # Demo
 
