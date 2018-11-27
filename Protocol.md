@@ -15,6 +15,6 @@ The Gnosis-compatible interface works as a drop-in replacement of [Gnosis' multi
 
 # The specification of proxy contracts
 
-The three arguments are **to, value, data**, respectively. The value is transferred from the contract to the destination `to`, and `data` is the data attached to this transaction. For example, [this](https://gist.github.com/andy0130tw/6385c080293d8de66ef697410629c7ba) a minimal construction. **The current Metamonk implementation set value to zero when sending transactions to proxy contract, in case that the function is non-payable.** As a result, always check whether the contract balance is sufficient before performing stored in the proxy contract.
+The three arguments are **to, value, data**, respectively. The value is transferred from the contract to the destination `to`, and `data` is the data attached to this transaction. As a reference, [**this**](https://gist.github.com/andy0130tw/6385c080293d8de66ef697410629c7ba) is a minimal construction. **The current Metamonk implementation set value to zero when sending transactions to proxy contract, in case that the function is non-payable.** As a result, always check whether the contract balance is sufficient before performing stored in the proxy contract.
 
 The above convention is hardcoded for now, but we are planning to make it fully-programmable to support as many proxy contracts as possible.
